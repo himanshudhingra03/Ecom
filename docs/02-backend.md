@@ -43,7 +43,7 @@ Each module has routes, a service layer and data access. Modules call each other
 | Authenticator | Authentication queue |
 | Admin | Full operations; sensitive actions are recorded in an audit log |
 
-Resellers and staff use multi-factor login. Every reseller query is restricted by `reseller_id` in the backend.
+Customers log in with Google or phone OTP; see [customer login](backend/01-customer-auth.md). Resellers and staff use multi-factor login. Every reseller query is restricted by `reseller_id` in the backend.
 
 ## Data model
 

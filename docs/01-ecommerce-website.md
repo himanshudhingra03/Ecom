@@ -85,6 +85,5 @@ The browser returning from the payment page does **not** prove payment. The webs
 ## Open decisions
 
 - Server-side rendering or browser-only.
-- Login method and guest checkout.
 - Brand name, visual design and languages.
 - Whether customers see the reseller's name on a joined reseller listing.

@@ -27,6 +27,7 @@ Example: a limited Nike shoe sells out at Nike because of high demand. Resellers
 | Scraping sources | Indian reseller websites |
 | Price freshness | Hourly or faster for popular products |
 | Chatbot | Grok; builds the cart, customer pays at checkout |
+| Customer login | Google or phone OTP; verified phone is mandatory, email can be skipped; guests can browse and use cart, login required at checkout ([backend](backend/01-customer-auth.md), [frontend](frontend/01-customer-auth.md)) |
 | Scale | 1,000 to 50,000 visitors a day |
 | Hosting | One server, Docker Compose |
 | Stack | React + TypeScript, Python + FastAPI, Scrapy, PostgreSQL |
@@ -165,7 +166,7 @@ sequenceDiagram
 | 3 | Courier partner and who pays reseller-to-hub shipping | Fulfilment |
 | 4 | Return, cancellation and failed-authentication policy | Orders, payouts |
 | 5 | Commission rates, subscription fees and payout schedule | Reseller billing |
-| 6 | Customer login method (phone OTP, email, Google) and guest checkout | Website, backend |
+| 6 | Production SMS provider for India OTP (no free production tier exists at scale; dev uses fake provider) | Backend |
 | 7 | Server-side rendering for Google search (recommended) or a browser-only React app | Website |
 | 8 | Server provider, server size, and acceptable downtime and data loss | Deployment |
 | 9 | GST, marketplace tax collection and invoicing rules, confirmed by a chartered accountant | Orders, payouts |
